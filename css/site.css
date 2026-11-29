@@ -703,6 +703,8 @@ html{scroll-behavior:smooth}
 .acoes-venda{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .acoes-venda .botao.contorno{background:#fff!important;color:#13285C;border:2px solid #1FA855}
 #lanchas-a-venda .venda-lancha{margin-top:28px}
+.venda-lancha{scroll-margin-top:96px}
+.venda-lancha:target{box-shadow:0 0 0 4px #2EC5E8,0 20px 40px -18px rgba(14,31,73,.5);border-radius:20px;animation:alvo-pisca 1.2s ease-in-out 2}
 
 .v360-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;max-width:980px;margin:30px auto 0}
 .v360{position:relative;margin:0;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#EAF2F8;cursor:grab;touch-action:pan-y;user-select:none;border:1.5px solid var(--linha)}
