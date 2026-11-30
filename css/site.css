@@ -692,7 +692,7 @@ ol.lista-art2 li{margin-bottom:10px}
 .pe-intro{margin:22px auto 0;text-align:center;max-width:760px;color:var(--suave)}
 @media (max-width:860px){.he2-grid{grid-template-columns:1fr;gap:26px}.he2-foto img{max-height:420px}.painel-escola{grid-template-columns:1fr;padding:22px 4px;margin-top:-56px}.pe-col{padding:4px 22px}.pe-col+.pe-col{border-left:0;border-top:1.5px solid rgba(46,197,232,.7);margin-top:16px;padding-top:18px}.he-barco svg{width:54px;height:34px}.he-titulo{gap:14px}.he-barco{padding-right:14px}.pe-tit{font-size:1.1rem}.painel-escola li{font-size:1.08rem}}
 
-/* ---------- escola náutica ---------- */
+/* ---------- Escola Náutica ---------- */
 .selo-escola{display:inline-block;background:#0D3B8C;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:10px}
 .cursos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
 .curso{background:var(--branco,#fff);border:1.5px solid var(--linha);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(19,40,92,.06)}
