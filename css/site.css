@@ -533,7 +533,9 @@ a.link-caixa em{font-style:normal;color:#1C8FC0;font-weight:700;font-size:.9rem}
 .lanc{position:relative;overflow:hidden;color:#fff;text-align:center;padding-block:clamp(40px,6vw,72px) clamp(28px,4vw,48px);background:radial-gradient(ellipse 70% 55% at 50% 58%,#1d4f8a 0%,rgba(29,79,138,0) 70%),linear-gradient(180deg,#071328 0%,#0B2545 55%,#0a3159 100%)}
 .lanc .miolo{position:relative;z-index:1}
 .lanc-selo{display:inline-block;background:var(--ouro);color:#3A2600;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
-.lanc h1{font-family:var(--f-titulo);font-size:clamp(1.5rem,3.4vw,2.5rem);line-height:1.2;margin:16px auto 8px;max-width:860px;color:#fff}
+.lanc h1{font-family:var(--f-titulo);font-size:clamp(1.5rem,3.4vw,2.5rem);line-height:1.2;margin:0 auto 18px;max-width:860px;color:#fff}
+.lanc-dest{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 auto 8px}
+.lanc-dest h2{font-family:var(--f-titulo);font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.25;margin:0;max-width:760px;color:#F2C46B}
 .lanc-sub{color:#B9D4EE;margin:0 auto;max-width:640px;font-size:clamp(.92rem,1.4vw,1.05rem)}
 .lanc-palco{position:relative;height:clamp(230px,28vw,330px);margin-top:4px;perspective:1400px;touch-action:pan-y;user-select:none}
 .lanc-fundo{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-family:var(--f-titulo);font-weight:700;font-size:clamp(3.4rem,13vw,10rem);letter-spacing:.04em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(185,212,238,.22);pointer-events:none;transition:opacity .35s}
