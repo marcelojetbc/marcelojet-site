@@ -650,7 +650,7 @@ html{scroll-behavior:smooth}
 .item-art img.capa-img.a3{object-position:50% 50%}
 @media (min-width:701px){.item-art>img{height:0;min-height:100%}}
 
-.capa.capa-a4 img{object-position:50% 8%}
+.capa.capa-a4 img{object-position:50% 50%}
 .lista-art2{counter-reset:none}
 ol.lista-art2{padding-left:22px}
 ol.lista-art2 li{margin-bottom:10px}
