@@ -135,12 +135,14 @@ document.querySelectorAll('.galeria').forEach(function(g){
   function grava(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   function lerS(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
   function gravaS(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+  // páginas que recebem anúncio: sem popup (e sem a notificação do artigo)
+  if(/(como-funciona|venda-de-lancha|escola-nautica-balneario-camboriu)(\.html)?$/.test(location.pathname)){window.__clubeVai=true; return;}
   if(lerS(K+'_visto')) return;
   if(/^#lancha/.test(location.hash)) return;
   window.__clubeVai=true;
   var feito=false;
   function abre(){
-    if(feito) return; feito=true; window.removeEventListener('scroll',rola);
+    if(feito) return; feito=true; clearTimeout(t); document.removeEventListener('mouseout',saiDesk); window.removeEventListener('scroll',rola);
     var o=document.createElement('div'); o.className='clube'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); o.setAttribute('aria-label','Clube do Mar');
     o.innerHTML='<div class="clube-caixa"><button type="button" class="clube-x" aria-label="Fechar">&times;</button>'+
       '<span class="clube-tag">Clube do Mar | Marcelo Jet</span>'+
@@ -163,8 +165,20 @@ document.querySelectorAll('.galeria').forEach(function(g){
       setTimeout(function(){o.remove()},300);
     });
   }
-  function rola(){var h=document.documentElement; if((h.scrollTop+innerHeight)/h.scrollHeight>0.5) abre();}
-  setTimeout(abre,10000); window.addEventListener('scroll',rola,{passive:true});
+  // abre depois de 20 segundos na página, ou quando a pessoa vai sair:
+  // no computador, o mouse sai pelo topo da janela; no celular, ela rola rápido de volta pro topo
+  var t=setTimeout(abre,20000);
+  function saiDesk(e){if(!e.relatedTarget && e.clientY<=0) abre();}
+  document.addEventListener('mouseout',saiDesk);
+  var maxY=0, ultY=0, ultT=Date.now();
+  function rola(){
+    var y=window.scrollY||document.documentElement.scrollTop, agora=Date.now();
+    if(y>maxY) maxY=y;
+    var vel=(ultY-y)/Math.max(agora-ultT,1);
+    if(maxY>innerHeight && vel>1.5 && y<maxY*0.5) abre();
+    ultY=y; ultT=agora;
+  }
+  window.addEventListener('scroll',rola,{passive:true});
 })();
 
 (function(){
