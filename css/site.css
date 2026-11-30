@@ -695,6 +695,19 @@ html{scroll-behavior:smooth}
 .atende{margin:16px auto 0;color:var(--suave);text-align:center;max-width:none}
 .menu-mob a.mob-escola{grid-column:span 2}
 @media (max-width:900px){.cursos{grid-template-columns:1fr}.mapa-escola{aspect-ratio:4/3}}
+.oferta-esc{max-width:620px;margin:28px auto 0;background:#fff;border:2.5px solid #2EC5E8;border-radius:24px;overflow:hidden;box-shadow:0 22px 44px -22px rgba(14,31,73,.45);text-align:center}
+.oe-topo{background:linear-gradient(180deg,#0D2A5C,#0B2150);color:#fff;padding:24px 20px 20px}
+.oe-tag{display:inline-block;background:#F26A21;color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+.oe-preco{margin-top:12px;display:flex;flex-direction:column;align-items:center}
+.oe-preco strong{font-family:"Montserrat",var(--f-texto);font-weight:800;font-size:clamp(2.4rem,6vw,3.2rem);line-height:1;color:#fff}
+.oe-preco span{color:#3FE0F5;font-weight:700;margin-top:6px}
+.oe-sub{margin:8px 0 0;color:rgba(255,255,255,.8);font-size:.92rem}
+.oe-itens{list-style:none;margin:0;padding:20px 26px 6px;text-align:left;display:grid;gap:10px}
+.oe-itens li{position:relative;padding-left:28px;line-height:1.45}
+.oe-itens li::before{content:"";position:absolute;left:4px;top:.45em;width:12px;height:12px;border-radius:50%;background:#2EC5E8}
+.oe-docs{margin:10px 26px 0;padding:12px 14px;background:#F3F8FC;border-radius:12px;text-align:left;font-size:.95rem}
+.oe-btn{margin:18px auto 6px}
+.oe-nota{margin:4px 0 20px;color:var(--suave);font-size:.85rem}
 
 .foto-ajuste .trilho img{filter:brightness(1.06) contrast(1.1) saturate(1.18)}
 .cond-venda{margin:-2px 0 10px;padding:10px 14px;background:#E9F8EF;border:1.5px solid #1FA855;border-radius:12px;color:#14874A;font-weight:700;font-size:.92rem}
