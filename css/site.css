@@ -655,6 +655,11 @@ html{scroll-behavior:smooth}
 ol.lista-art2{padding-left:22px}
 ol.lista-art2 li{margin-bottom:10px}
 
+.capa.capa-a5 img{object-position:50% 40%}
+.fig-a5{margin:22px 0}
+.fig-a5 img{width:100%;height:auto;border-radius:14px;display:block}
+.leg-a5{font-size:.78rem;color:#6b7a8c;margin-top:6px;text-align:right}
+
 #onde-ter .caixa{margin:0 0 14px}
 #onde-ter h2+.caixa{margin-top:18px}
 #onde-ter ul{padding-left:20px;margin:14px 0 0;display:grid;gap:10px;line-height:1.6}
