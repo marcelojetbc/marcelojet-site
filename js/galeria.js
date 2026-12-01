@@ -24,7 +24,7 @@ document.querySelectorAll('.galeria').forEach(function(g){
   setTimeout(function(){
     if(window.__clubeVai || /^#lancha/.test(location.hash)) return;
     var w=document.createElement('div');w.className='notif';w.setAttribute('role','status');
-    w.innerHTML='<a class="notif-link" href="'+ART+'"><span class="notif-ico" aria-hidden="true">MJ</span><span class="notif-txt"><span class="notif-top"><b>MARCELO JET</b><i>agora</i></span><strong>Cota vale a pena? Veja a conta</strong><span>O dinheiro que sobra pode pagar o custo fixo. Veja a conta com lanchas e jets reais.</span></span></a><button class="notif-x" type="button" aria-label="Fechar">&times;</button>';
+    w.innerHTML='<a class="notif-link" href="'+ART+'"><span class="notif-ico" aria-hidden="true">MJ</span><span class="notif-txt"><span class="notif-top"><b>MARCELO JET</b><i>agora</i></span><strong>Dicas</strong><span>O dinheiro que sobra pode pagar o custo fixo. Veja a conta com lanchas e jets reais.</span></span></a><button class="notif-x" type="button" aria-label="Fechar">&times;</button>';
     document.body.appendChild(w);grava(K+'_s','1',true);
     requestAnimationFrame(function(){w.classList.add('on')});
     w.querySelector('.notif-x').onclick=function(){w.classList.remove('on');grava(K+'_x','1');setTimeout(function(){w.remove()},400)};
