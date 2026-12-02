@@ -668,6 +668,13 @@ ol.lista-art2 li{margin-bottom:10px}
 .fig-a5 img{width:100%;height:auto;border-radius:14px;display:block}
 .leg-a5{font-size:.78rem;color:#6b7a8c;margin-top:6px;text-align:right}
 
+.capa.capa-a6 img{object-position:50% 18%}
+.item-art img.capa-img.a6{object-position:50% 22%}
+.mini-l img.foco-nome{object-position:50% 12%}
+.fig-a6{margin:18px 0}
+.fig-a6 img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 45%;border-radius:14px;display:block}
+figure.mini-l{margin:0}
+
 #onde-ter .caixa{margin:0 0 14px}
 #onde-ter h2+.caixa{margin-top:18px}
 #onde-ter ul{padding-left:20px;margin:14px 0 0;display:grid;gap:10px;line-height:1.6}
@@ -732,6 +739,23 @@ ol.lista-art2 li{margin-bottom:10px}
 .oe-btn{margin:18px auto 6px}
 .oe-nota{margin:4px 0 20px;color:var(--suave);font-size:.85rem}
 
+.alug-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+.alug-card{background:#fff;border:1px solid var(--linha,#d7e6f0);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.alug-card>img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 62%;display:block}
+.alug-corpo{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.alug-corpo h3{margin:0}
+.alug-sub{margin:0;color:var(--suave)}
+.alug-precos{list-style:none;margin:6px 0 10px;padding:0}
+.alug-precos li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:10px 0;border-bottom:1px solid #e6eef5}
+.alug-precos li span{flex:1;color:var(--suave)}
+.alug-precos li strong{font-size:1.25rem;color:var(--azul,#13285C)}
+.alug-precos li small{flex-basis:100%;text-align:right;color:var(--suave);font-size:.8rem}
+.alug-corpo .botao{margin-top:auto;align-self:flex-start}
+.alug-nota{text-align:center;color:var(--suave);margin-top:18px;font-size:.9rem}
+.alug-info{margin-top:32px}
+.alug-lista{margin:8px 0 0;padding-left:18px;line-height:1.8}
+@media (max-width:700px){.alug-grade{grid-template-columns:1fr}}
+
 .foto-ajuste .trilho img{filter:brightness(1.06) contrast(1.1) saturate(1.18)}
 .cond-venda{margin:-2px 0 10px;padding:10px 14px;background:#E9F8EF;border:1.5px solid #1FA855;border-radius:12px;color:#14874A;font-weight:700;font-size:.92rem}
 .venda-lancha + .venda-lancha{margin-top:36px}
@@ -791,6 +815,10 @@ ol.lista-art2 li{margin-bottom:10px}
 .preco-bf .bf-valores strong{display:inline}
 .preco-bf .bf-op{display:inline-block;align-self:flex-start;margin-top:8px;background:#13285C;color:#E3C98F;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
 @media (max-width:700px){.preco-bf .bf-valores{flex-direction:column;gap:0}}
+.op .preco-bf .bf-de{font-size:1rem}
+.op .preco-bf .bf-valores{gap:0 10px}
+.op .preco-bf .bf-op{font-size:.66rem;padding:4px 10px;letter-spacing:.04em;white-space:nowrap}
+@media (max-width:700px){.op .preco-bf .bf-op{font-size:.6rem;padding:5px 9px;letter-spacing:.02em;white-space:normal;line-height:1.3;border-radius:10px}}
 .preco-bf .bf-cond{display:block;font-size:.78rem;color:#9C7B3C;font-style:italic;margin-top:6px}
 #lanchas-oportunidade{scroll-margin-top:96px}
 .menu-mob a.mob-bf{grid-column:1/-1;display:flex;align-items:center;justify-content:center;background:#13285C;color:#E3C98F;font-weight:600;letter-spacing:.03em;border-color:#13285C}

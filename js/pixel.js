@@ -8,12 +8,13 @@
     'como-funciona.html': 'Como funciona a cota',
     'venda-de-jet-ski.html': 'Venda de jet ski',
     'guarda-de-jet-ski.html': 'Guarda de jet ski',
+    'aluguel-de-jet-ski-balneario-camboriu.html': 'Aluguel de jet ski',
     'escola-nautica-balneario-camboriu.html': 'Escola Náutica Barcosul',
     'venda-de-lancha.html': 'Venda de lancha'
   };
   var arq = location.pathname.split('/').pop();
   var pagina = paginas[arq] || arq;
-  var categoria = /escola/.test(arq) ? 'Escola Náutica' : /lancha/.test(arq) ? 'Venda de lancha' : /venda/.test(arq) ? 'Venda de jet' : /guarda/.test(arq) ? 'Guarda de jet' : 'Cotas';
+  var categoria = /escola/.test(arq) ? 'Escola Náutica' : /aluguel/.test(arq) ? 'Aluguel de jet' : /lancha/.test(arq) ? 'Venda de lancha' : /venda/.test(arq) ? 'Venda de jet' : /guarda/.test(arq) ? 'Guarda de jet' : 'Cotas';
   if (arq && arq !== 'index.html') fbq('track', 'ViewContent', {content_name: pagina, content_category: categoria});
 
   function nomeItem(el){
