@@ -668,6 +668,12 @@ ol.lista-art2 li{margin-bottom:10px}
 .fig-a5 img{width:100%;height:auto;border-radius:14px;display:block}
 .leg-a5{font-size:.78rem;color:#6b7a8c;margin-top:6px;text-align:right}
 
+.dest-cota{display:flex;flex-direction:column;gap:6px;margin:26px 0;padding:22px 24px;border-radius:18px;background:#13285C;color:#fff;text-decoration:none;border:1px solid #2EC5E8}
+.dest-cota .dc-rot{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#7FE3F7;font-weight:700}
+.dest-cota b{font-size:1.35rem}
+.dest-cota span{color:#dbe6f5}
+.dest-cota em{font-style:normal;font-weight:700;color:#7FE3F7;margin-top:4px}
+.dest-cota:hover em{text-decoration:underline}
 .capa.capa-a6 img{object-position:50% 18%}
 .item-art img.capa-img.a6{object-position:50% 22%}
 .mini-l img.foco-nome{object-position:50% 12%}
