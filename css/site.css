@@ -681,6 +681,14 @@ ol.lista-art2 li{margin-bottom:10px}
 .fig-a6 img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 45%;border-radius:14px;display:block}
 figure.mini-l{margin:0}
 
+.capa.capa-a7 img{object-position:50% 70%}
+.resumo-a7{background:#f2f7fb;border-left:4px solid #1d6fd6;border-radius:10px;padding:16px 18px;margin:0 0 22px}
+.resumo-a7 ul{margin:8px 0 0;padding-left:18px}
+.resumo-a7 li{margin-bottom:4px}
+ul.lista-a7{padding-left:22px}
+ul.lista-a7 li{margin-bottom:6px}
+.cmp-a7 td.nao{color:#b3261e;font-weight:700}
+
 #onde-ter .caixa{margin:0 0 14px}
 #onde-ter h2+.caixa{margin-top:18px}
 #onde-ter ul{padding-left:20px;margin:14px 0 0;display:grid;gap:10px;line-height:1.6}
