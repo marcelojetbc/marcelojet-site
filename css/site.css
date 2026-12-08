@@ -799,6 +799,11 @@ ul.lista-a7 li{margin-bottom:6px}
 .video-card{aspect-ratio:4/5;border-radius:20px;overflow:hidden;height:auto;border:1.5px solid var(--linha)}
 @media (max-width:700px){.v360-grade{grid-template-columns:1fr;gap:16px}}
 
+.ver-pagina{margin:4px 0 12px}
+.ver-pagina a{color:#13285C;font-weight:700;text-decoration:none;border-bottom:2px solid #2EC5E8}
+.nota-ficha{font-size:.8rem;opacity:.75;margin-top:10px}
+#sobre-o-modelo .dados{margin-top:8px}
+
 /* ---------- popup Clube do Mar ---------- */
 .clube{position:fixed;inset:0;z-index:500;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(4,12,28,.55);backdrop-filter:blur(3px);opacity:0;transition:opacity .3s}
 .clube.on{opacity:1}
