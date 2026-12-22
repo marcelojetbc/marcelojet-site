@@ -789,6 +789,10 @@ ul.lista-a7 li{margin-bottom:6px}
 .alug-corpo .botao{margin-top:auto;align-self:flex-start}
 .alug-nota{text-align:center;color:var(--suave);margin-top:18px;font-size:.9rem}
 .alug-info{margin-top:32px}
+.alug-parceria{display:flex;flex-direction:column;align-items:center;gap:10px;margin:26px 0 0}
+.alug-parceria span{color:#fff;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.alug-parceria img{width:210px;height:auto;display:block}
+@media (max-width:700px){.alug-parceria{margin-top:20px;gap:8px}.alug-parceria img{width:150px}}
 .alug-lista{margin:8px 0 0;padding-left:18px;line-height:1.8}
 @media (max-width:700px){.alug-grade{grid-template-columns:1fr}}
 
